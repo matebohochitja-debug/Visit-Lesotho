@@ -1,0 +1,19 @@
+header{
+	background-color: lightblue;
+	color: black;
+}
+main{
+	margin-top: 50px;
+}
+section{
+	background-color: white;
+	padding: 20px;
+	border-radius: 10px;
+	max-width: 600px;
+}
+footer {
+    background-color: lightblue;
+    color: black;
+    text-align: center;
+    padding: 20px;
+}

@@ -1,0 +1,16 @@
+header{
+	background-color: lightblue;
+	color: black;
+}
+p{
+	color: darkpink;
+}
+h1, h2{
+	color: black;
+}
+footer {
+    background-color: lightblue;
+    color: black;
+    text-align: center;
+    padding: 20px;
+}

@@ -1,0 +1,22 @@
+header{
+	background-color: lightblue;
+	color: black;
+}
+p{
+	color: blue;
+}
+h1, h2{
+	color: black;
+}
+.accordion-button{
+	font-weight: bold;
+}
+.accordion-body{
+	background-color: white;
+}
+footer {
+    background-color: lightblue;
+    color: black;
+    text-align: center;
+    padding: 20px;
+}
