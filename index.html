@@ -29,6 +29,7 @@
     </header>
 
     <main>
+	  <button onclick="changeMode()">Dark/Light</button>	
       <h1>LESOTHO</h1> 
 
         <div class="container my-4">
@@ -74,6 +75,9 @@
         function welcomeMessage() {
             alert("Welcome to Lesotho!");
         }
+		function chngeMode() {
+			document.body.classList.toggle("dark-mode");
+		}
     </script>
 
     <footer>&copy;Expore Lesotho. Descover the beauty of Moutain Kingdom</footer>
